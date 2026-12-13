@@ -279,3 +279,226 @@ footer {
         object-fit: cover;
         display: block;
     }
+
+/* MOBILE PHONE AND TABLET LAYOUT */
+
+@media screen and (max-width: 768px) {
+
+    /* General Page Layout */
+
+    body {
+        margin: 10px;
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    /* Header and Logo */
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 80px;
+        height: 80px;
+    }
+
+    /* Navigation Bar */
+
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        width: 100%;
+    }
+
+    nav li a {
+        padding: 15px 5px;
+        font-size: 14px;
+    }
+
+    /* Services Page */
+
+    .services-container {
+        display: flex !important;
+        flex-direction: column !important;
+        margin: 10px;
+        gap: 20px !important;
+    }
+
+    .services-text {
+        width: 100% !important;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    .services-container > div {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .services-container img {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    /* News and Events Page */
+
+    .news-container {
+        margin: 10px;
+    }
+
+    .newsletter {
+        padding: 10px;
+        text-align: center;
+    }
+
+    .news-bottom {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .club-map,
+    .upcoming-events {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .club-map iframe {
+        width: 100%;
+        height: 300px;
+        min-height: 300px;
+    }
+
+    /* Members Bikes Page */
+
+    .members-container {
+        margin: 10px;
+    }
+
+    .bike-row {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 30px;
+    }
+
+    .bike-image,
+    .bike-info {
+        width: 100%;
+    }
+
+    .bike-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .bike-info {
+        text-align: center;
+        padding: 10px;
+    }
+
+    /* About Us Page */
+
+    .about-container {
+        margin: 10px;
+    }
+
+    .club-start {
+        padding: 10px;
+        text-align: center;
+    }
+
+    .about-bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-image,
+    .club-history {
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .about-image img {
+        width: 150px !important;
+        height: auto !important;
+    }
+
+    /* Contact Us Page */
+
+    .contact-container {
+        display: flex;
+        flex-direction: column;
+        margin: 10px;
+        gap: 20px;
+    }
+
+    .contact-form,
+    .contact-info {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .contact-form form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .contact-form button {
+        width: 100%;
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .contact-info {
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    /* Homepage Reviews */
+
+    .review-content {
+        flex-direction: column;
+    }
+
+    /* Footer */
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    footer p,
+    footer a {
+        font-size: 14px;
+    }
+}
