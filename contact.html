@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Millfield Biker Club</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+
+    <header>
+
+        <div class="logo">
+            <img src="Images/logo.png" alt="Millfield Biker Club Logo">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="news.html">News &amp; Events</a></li>
+                <li><a href="bikes.html">Members Bikes</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a class="active" href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Contact Page -->
+
+    <main class="contact-container">
+
+        <!-- Contact Form  -->
+
+        <section class="contact-form">
+
+            <h1>Contact Us</h1>
+
+            <p>Please complete the form below to get in touch.</p>
+
+            <form action="mailto:millfieldbikerclub@example.com"
+                  method="post" enctype="text/plain">
+
+                <label for="firstname">First Name</label>
+                <input type="text" id="firstname" name="firstname"
+                       placeholder="Enter your first name" required>
+
+                <label for="surname">Surname</label>
+                <input type="text" id="surname" name="surname"
+                       placeholder="Enter your surname" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email address" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your phone number">
+
+                <label for="membership">Are you a member?</label>
+
+                <select id="membership" name="membership" required>
+                    <option value="">Please select</option>
+                    <option value="Yes">Yes</option>
+                    <option value="No">No</option>
+                </select>
+
+                <label for="subject">Reason for Contact</label>
+
+                <select id="subject" name="subject" required>
+                    <option value="">Please select</option>
+                    <option>General Enquiry</option>
+                    <option>Joining the Club</option>
+                    <option>Upcoming Events</option>
+                    <option>Group Rides</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="message">Your Message</label>
+
+                <textarea id="message" name="message" rows="6"
+                          placeholder="Enter your message here..."
+                          required></textarea>
+
+                <button type="submit">Submit</button>
+
+                <button type="reset">Clear Form</button>
+
+            </form>
+
+        </section>
+
+        <!-- Contact Information on the Right -->
+
+        <section class="contact-info">
+
+            <h2>Get in Touch</h2>
+
+            <p>
+                Have a question about Millfield Biker Club?
+                Whether you are an existing member or interested
+                in joining, we would love to hear from you.
+            </p>
+
+            <h3>Our Address</h3>
+
+            <p>
+                Millfield Biker Club<br>
+                12 Millfield Road<br>
+                Belfast<br>
+                Northern Ireland
+            </p>
+
+            <h3>Email Address</h3>
+
+            <p>
+                <a href="mailto:millfieldbikerclub@gmail.com">
+                    millfieldbikerclub@gmail.com
+                </a>
+            </p>
+
+            <h3>Telephone Number</h3>
+
+            <p>
+                <a href="tel:02896496000">028 9649 6000</a>
+            </p>
+
+            <h3>Opening Hours</h3>
+
+            <p>Monday - Friday: 9am - 5pm</p>
+            <p>Saturday: 10am - 4pm</p>
+            <p>Sunday: 10am - 4pm</p>
+
+            <h3>Joining Our Club</h3>
+
+            <p>
+                If you are interested in becoming a member,
+                please complete the contact form and select
+                Joining the Club as your reason for contacting us.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>12 Millfield Road, Belfast</p>
+
+        <a href="Contact.html">CONTACT US FOR MORE INFO!!</a>
+
+    </footer>
+
+</body>
+
+</html>
